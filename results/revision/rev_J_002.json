@@ -1,0 +1,27 @@
+{
+ "cfg": {
+  "block": "V",
+  "feat": "gauss",
+  "innov": "normal",
+  "c": 0.5,
+  "kappa": 0.1,
+  "T": 40,
+  "n": 400,
+  "P": 20,
+  "z": 0.5,
+  "sig": "reg",
+  "r2": 0.1,
+  "omit_var": 0.2,
+  "omit_rho": 0.9,
+  "kind": "boundary",
+  "lb": true,
+  "xfit": false,
+  "scale": 1.5090421084920715
+ },
+ "reps": 2000,
+ "p_rej": 0.286,
+ "p_flag": 0.922,
+ "p_rej_and_flag": 0.259,
+ "p_rej_and_pass": 0.027,
+ "p_rej_given_pass": 0.34615384615384615
+}
