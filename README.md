@@ -3,6 +3,11 @@
 Hasan Fallahgoul, School of Mathematics and Centre for Quantitative Finance and Investment Strategies,
 Monash University.
 
+Paper: https://ssrn.com/abstract=7610138. Companion paper, for benchmarks that regress on lags of the target:
+"Testing High-Dimensional Forecasts against Autoregressive Benchmarks", https://ssrn.com/abstract=7856521
+(code: https://github.com/hfallahgoul/ar-benchmark-forecast-tests). The test is implemented in the Python package
+[nctest](https://github.com/hfallahgoul/nctest) (`pip install nctest`).
+
 This repository reproduces every table and figure of the paper. Each one can be rebuilt in about a minute
 from the saved simulation output in `results/`, or regenerated from scratch.
 
